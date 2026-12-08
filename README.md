@@ -117,3 +117,8 @@ For questions or suggestions, open a GitHub Issue in this repository.
 ## Project Status
 
 WAFFIR is a prototype developed for learning, demonstration, and evaluation purposes.
+
+## Future Improvements
+
+- Improve user experience.
+- Add more features based on user feedback.
