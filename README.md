@@ -113,3 +113,7 @@ Do not treat proposed or unverified items as completed functionality.
 Created as a hands-on product-building and learning project by **Fatima Aqeel**.
 
 For questions or suggestions, open a GitHub Issue in this repository.
+
+## Project Status
+
+WAFFIR is a prototype developed for learning, demonstration, and evaluation purposes.
